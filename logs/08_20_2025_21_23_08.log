@@ -1,0 +1,7 @@
+[ 2025-08-20 21:23:08,454 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 21:23:08,462 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 21:23:08,463 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 21:23:08,499 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 21:23:08,511 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 21:23:08,536 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 21:23:08,601 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\training_pipeline.py, line 21 -> too many values to unpack (expected 2)

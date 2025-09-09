@@ -1,0 +1,11 @@
+[ 2025-08-20 21:19:18,243 ] 10 root - INFO - ===== Training Pipeline Started =====
+[ 2025-08-20 21:19:18,244 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 21:19:18,272 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 21:19:18,282 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 21:19:18,319 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 21:19:18,341 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 21:19:18,367 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 21:19:18,368 ] 15 root - INFO - Data Ingestion completed. Train: artifacts\train.csv, Test: artifacts\test.csv
+[ 2025-08-20 21:19:18,433 ] 22 root - INFO - Data Transformation completed.
+[ 2025-08-20 21:19:18,434 ] 32 root - ERROR - Error occurred in training pipeline
+[ 2025-08-20 21:19:18,435 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\training_pipeline.py, line 25 -> ModelTrainer.__init__() missing 2 required positional arguments: 'train_path' and 'test_path'

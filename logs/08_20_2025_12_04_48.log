@@ -1,0 +1,1 @@
+[ 2025-08-20 12:04:48,704 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\components\model_trainer.py, line 56 -> OneHotEncoder.__init__() got an unexpected keyword argument 'sparse'

@@ -1,0 +1,12 @@
+[ 2025-08-20 11:54:27,949 ] 8 logger - INFO - \U0001f680 Starting Stroke Prediction Training Pipeline
+[ 2025-08-20 11:54:27,950 ] 19 logger - INFO - Starting data ingestion...
+[ 2025-08-20 11:54:28,001 ] 26 logger - INFO - Dataset loaded successfully.
+[ 2025-08-20 11:54:28,098 ] 35 logger - INFO - Train-test split completed.
+[ 2025-08-20 11:54:28,099 ] 13 logger - INFO - Data Ingestion complete. Train: artifacts\train.csv, Test: artifacts\test.csv
+[ 2025-08-20 11:54:28,205 ] 59 logger - INFO - Preprocessor saved successfully.
+[ 2025-08-20 11:54:28,206 ] 20 logger - INFO - Data Transformation complete.
+[ 2025-08-20 11:54:28,256 ] 40 logger - INFO - LogisticRegression ROC-AUC: 0.840
+[ 2025-08-20 11:54:29,854 ] 40 logger - INFO - RandomForest ROC-AUC: 0.797
+[ 2025-08-20 11:54:32,092 ] 40 logger - INFO - XGBoost ROC-AUC: 0.802
+[ 2025-08-20 11:54:32,111 ] 47 logger - INFO - Best model saved: LogisticRegression
+[ 2025-08-20 11:54:32,115 ] 25 logger - INFO - Model Training complete. Best Model: LogisticRegression, ROC-AUC: 0.840

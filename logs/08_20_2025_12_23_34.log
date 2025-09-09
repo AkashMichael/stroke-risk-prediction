@@ -1,0 +1,4 @@
+[ 2025-08-20 12:23:34,427 ] 36 root - INFO - \U0001f680 Running PredictPipeline example...
+[ 2025-08-20 12:23:35,403 ] 18 root - INFO - \u2705 Loaded best model from artifacts\best_model.pkl
+[ 2025-08-20 12:23:35,426 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\predict_pipeline.py, line 24 -> could not convert string to float: 'Male'
+[ 2025-08-20 12:23:35,426 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\predict_pipeline.py, line 53 -> \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\predict_pipeline.py, line 24 -> could not convert string to float: 'Male'

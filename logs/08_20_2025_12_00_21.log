@@ -1,0 +1,15 @@
+[ 2025-08-20 12:00:21,369 ] 8 logger - INFO - \U0001f680 Starting Stroke Prediction Training Pipeline
+[ 2025-08-20 12:00:21,370 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 12:00:21,387 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 12:00:21,389 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 12:00:21,425 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 12:00:21,432 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 12:00:21,477 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 12:00:21,478 ] 13 logger - INFO - Data Ingestion complete. Train: artifacts\train.csv, Test: artifacts\test.csv
+[ 2025-08-20 12:00:21,574 ] 59 logger - INFO - Preprocessor saved successfully.
+[ 2025-08-20 12:00:21,575 ] 20 logger - INFO - Data Transformation complete.
+[ 2025-08-20 12:00:21,612 ] 40 logger - INFO - LogisticRegression ROC-AUC: 0.842
+[ 2025-08-20 12:00:23,018 ] 40 logger - INFO - RandomForest ROC-AUC: 0.786
+[ 2025-08-20 12:00:25,399 ] 40 logger - INFO - XGBoost ROC-AUC: 0.786
+[ 2025-08-20 12:00:25,423 ] 47 logger - INFO - Best model saved: LogisticRegression
+[ 2025-08-20 12:00:25,427 ] 25 logger - INFO - Model Training complete. Best Model: LogisticRegression, ROC-AUC: 0.842

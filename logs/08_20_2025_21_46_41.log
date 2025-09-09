@@ -1,0 +1,118 @@
+[ 2025-08-20 21:46:43,489 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 21:46:43,507 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 21:46:43,508 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 21:46:43,531 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 21:46:43,539 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 21:46:43,556 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 21:46:53,490 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\components\model_trainer.py, line 51 -> 
+All the 24 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+8 fits failed with the following error:
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\model_selection\_validation.py", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\pipeline.py", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\linear_model\_logistic.py", line 1247, in fit
+    X, y = validate_data(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 2971, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1368, in check_X_y
+    X = check_array(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1053, in check_array
+    array = _asarray_with_order(array, order=order, dtype=dtype, xp=xp)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\_array_api.py", line 757, in _asarray_with_order
+    array = numpy.asarray(array, order=order, dtype=dtype)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\pandas\core\generic.py", line 2168, in __array__
+    arr = np.asarray(values, dtype=dtype)
+ValueError: could not convert string to float: 'Male'
+
+--------------------------------------------------------------------------------
+16 fits failed with the following error:
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\model_selection\_validation.py", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\pipeline.py", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\linear_model\_logistic.py", line 1247, in fit
+    X, y = validate_data(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 2971, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1368, in check_X_y
+    X = check_array(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1053, in check_array
+    array = _asarray_with_order(array, order=order, dtype=dtype, xp=xp)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\_array_api.py", line 757, in _asarray_with_order
+    array = numpy.asarray(array, order=order, dtype=dtype)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\pandas\core\generic.py", line 2168, in __array__
+    arr = np.asarray(values, dtype=dtype)
+ValueError: could not convert string to float: 'Female'
+
+[ 2025-08-20 21:46:53,491 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\training_pipeline.py, line 19 -> \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\components\model_trainer.py, line 51 -> 
+All the 24 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+8 fits failed with the following error:
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\model_selection\_validation.py", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\pipeline.py", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\linear_model\_logistic.py", line 1247, in fit
+    X, y = validate_data(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 2971, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1368, in check_X_y
+    X = check_array(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1053, in check_array
+    array = _asarray_with_order(array, order=order, dtype=dtype, xp=xp)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\_array_api.py", line 757, in _asarray_with_order
+    array = numpy.asarray(array, order=order, dtype=dtype)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\pandas\core\generic.py", line 2168, in __array__
+    arr = np.asarray(values, dtype=dtype)
+ValueError: could not convert string to float: 'Male'
+
+--------------------------------------------------------------------------------
+16 fits failed with the following error:
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\model_selection\_validation.py", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\pipeline.py", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\linear_model\_logistic.py", line 1247, in fit
+    X, y = validate_data(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 2971, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1368, in check_X_y
+    X = check_array(
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\validation.py", line 1053, in check_array
+    array = _asarray_with_order(array, order=order, dtype=dtype, xp=xp)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\sklearn\utils\_array_api.py", line 757, in _asarray_with_order
+    array = numpy.asarray(array, order=order, dtype=dtype)
+  File "C:\Users\DELL\OneDrive\Desktop\BDA project\venv\lib\site-packages\pandas\core\generic.py", line 2168, in __array__
+    arr = np.asarray(values, dtype=dtype)
+ValueError: could not convert string to float: 'Female'
+

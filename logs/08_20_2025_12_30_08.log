@@ -1,0 +1,16 @@
+[ 2025-08-20 12:30:08,758 ] 9 root - INFO - \U0001f680 Starting Training Pipeline...
+[ 2025-08-20 12:30:08,758 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 12:30:08,771 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 12:30:08,779 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 12:30:08,794 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 12:30:08,801 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 12:30:08,816 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 12:30:08,817 ] 27 root - INFO - \U0001f4e5 Loading train and test data...
+[ 2025-08-20 12:30:08,841 ] 40 root - INFO - Numeric features: ['age', 'hypertension', 'heart_disease', 'avg_glucose_level', 'bmi']
+[ 2025-08-20 12:30:08,841 ] 41 root - INFO - Categorical features: ['gender', 'ever_married', 'work_type', 'Residence_type', 'smoking_status']
+[ 2025-08-20 12:30:08,841 ] 82 root - INFO - \U0001f50d Training LogisticRegression...
+[ 2025-08-20 12:30:11,775 ] 82 root - INFO - \U0001f50d Training RandomForest...
+[ 2025-08-20 12:30:14,762 ] 99 root - INFO - \U0001f3c6 Best model: LogisticRegression with ROC AUC: 0.8414
+[ 2025-08-20 12:30:14,767 ] 106 root - INFO - Model saved at: artifacts\models\best_model.pkl
+[ 2025-08-20 12:30:14,768 ] 22 root - ERROR - \u274c Error in Training Pipeline
+[ 2025-08-20 12:30:14,768 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\training_pipeline.py, line 17 -> too many values to unpack (expected 2)

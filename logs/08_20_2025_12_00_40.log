@@ -1,0 +1,3 @@
+[ 2025-08-20 12:00:42,185 ] 23 logger - INFO - \u2705 Preprocessor and model loaded successfully.
+[ 2025-08-20 12:00:42,185 ] 34 logger - INFO - \U0001f50d Starting prediction pipeline...
+[ 2025-08-20 12:00:42,196 ] 43 logger - INFO - \u2705 Prediction completed successfully.

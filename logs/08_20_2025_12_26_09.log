@@ -1,0 +1,16 @@
+[ 2025-08-20 12:26:09,449 ] 9 root - INFO - \U0001f680 Starting Training Pipeline...
+[ 2025-08-20 12:26:09,450 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 12:26:09,462 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 12:26:09,463 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 12:26:09,483 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 12:26:09,487 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 12:26:09,504 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 12:26:09,506 ] 28 root - INFO - Reading train and test data
+[ 2025-08-20 12:26:09,535 ] 80 root - INFO - Training and tuning: LogisticRegression
+[ 2025-08-20 12:26:12,999 ] 94 root - INFO - LogisticRegression Best Params: {'classifier__C': 0.1}
+[ 2025-08-20 12:26:12,999 ] 95 root - INFO - LogisticRegression ROC AUC: 0.8414
+[ 2025-08-20 12:26:13,005 ] 80 root - INFO - Training and tuning: RandomForest
+[ 2025-08-20 12:26:15,625 ] 94 root - INFO - RandomForest Best Params: {'classifier__max_depth': 5, 'classifier__n_estimators': 200}
+[ 2025-08-20 12:26:15,625 ] 95 root - INFO - RandomForest ROC AUC: 0.8411
+[ 2025-08-20 12:26:15,638 ] 107 root - INFO - Best model saved: LogisticRegression with ROC AUC=0.8414
+[ 2025-08-20 12:26:15,638 ] 19 root - INFO - \u2705 Training Pipeline Completed Successfully

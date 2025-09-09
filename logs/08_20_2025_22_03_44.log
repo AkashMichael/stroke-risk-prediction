@@ -1,0 +1,1 @@
+[ 2025-08-20 22:03:46,012 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\predict_pipeline.py, line 25 -> columns are missing: {'id'}

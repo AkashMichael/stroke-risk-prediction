@@ -1,0 +1,11 @@
+[ 2025-08-20 12:15:54,081 ] 8 logger - INFO - \U0001f680 Starting Stroke Prediction Training Pipeline
+[ 2025-08-20 12:15:54,081 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 12:15:54,105 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 12:15:54,106 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 12:15:54,124 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 12:15:54,128 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 12:15:54,143 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 12:15:54,143 ] 13 logger - INFO - Data Ingestion complete. Train: artifacts\train.csv, Test: artifacts\test.csv
+[ 2025-08-20 12:15:54,188 ] 59 logger - INFO - Preprocessor saved successfully.
+[ 2025-08-20 12:15:54,188 ] 20 logger - INFO - Data Transformation complete.
+[ 2025-08-20 12:15:54,189 ] 32 logger - ERROR - \u274c Error in training pipeline: ModelTrainer.__init__() missing 2 required positional arguments: 'train_path' and 'test_path'

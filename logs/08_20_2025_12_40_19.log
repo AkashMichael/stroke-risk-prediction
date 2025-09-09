@@ -1,0 +1,1 @@
+[ 2025-08-20 12:40:19,751 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\predict_pipeline.py, line 12 -> Best model not found at artifacts\models\best_model.pkl

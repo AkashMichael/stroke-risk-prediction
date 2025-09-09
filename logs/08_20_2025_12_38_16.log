@@ -1,0 +1,7 @@
+[ 2025-08-20 12:38:16,952 ] 21 root - INFO - \U0001f680 Starting data ingestion process...
+[ 2025-08-20 12:38:16,960 ] 32 root - INFO - \u2705 Dataset loaded successfully with shape (5110, 12)
+[ 2025-08-20 12:38:16,960 ] 37 root - INFO - \U0001f5d1\ufe0f Dropped 'id' column from dataset.
+[ 2025-08-20 12:38:16,975 ] 44 root - INFO - \U0001f4be Raw data saved to: artifacts\raw_data.csv
+[ 2025-08-20 12:38:16,978 ] 48 root - INFO - \u2702\ufe0f Train-test split completed.
+[ 2025-08-20 12:38:16,993 ] 53 root - INFO - \U0001f4be Train and test data saved.
+[ 2025-08-20 12:38:16,993 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\training_pipeline.py, line 14 -> DataTransformation.__init__() takes 1 positional argument but 3 were given

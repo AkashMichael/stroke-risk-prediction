@@ -1,0 +1,5 @@
+[ 2025-08-20 11:52:03,672 ] 8 logger - INFO - \U0001f680 Starting Stroke Prediction Training Pipeline
+[ 2025-08-20 11:52:03,673 ] 19 logger - INFO - Starting data ingestion...
+[ 2025-08-20 11:52:03,673 ] 39 logger - ERROR - Error in Data Ingestion.
+[ 2025-08-20 11:52:03,673 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\components\data_ingestion.py, line 23 -> File not found: notebook/data/healthcare-dataset-stroke-data.csv
+[ 2025-08-20 11:52:03,674 ] 32 logger - ERROR - \u274c Error in training pipeline: \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\components\data_ingestion.py, line 23 -> File not found: notebook/data/healthcare-dataset-stroke-data.csv

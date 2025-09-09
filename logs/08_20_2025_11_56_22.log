@@ -1,0 +1,3 @@
+[ 2025-08-20 11:56:24,716 ] 23 logger - INFO - \u2705 Preprocessor and model loaded successfully.
+[ 2025-08-20 11:56:24,716 ] 34 logger - INFO - \U0001f50d Starting prediction pipeline...
+[ 2025-08-20 11:56:24,717 ] 22 logger - ERROR - \u274c Error occurred in Python script: C:\Users\DELL\OneDrive\Desktop\BDA project\pipeline\predict_pipeline.py, line 37 -> columns are missing: {'id'}
